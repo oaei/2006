@@ -1,0 +1,127 @@
+<html>
+<head>
+<title>Ontology Alignment Evaluation 2006::directory results</title>
+</head>
+<body>
+
+<a href=".."><img width="20%" border="0" src="../../../oaei.jpg" align="right" /></a>
+
+<h1>Directory results</h1>
+
+<p>This test case aims at providing a challenging task for ontology matchers in the domain of
+large directories.</p>
+
+<h2>Test set</h2>
+
+<p>The data set exploited in the web directories matching task was constructed
+from Google, Yahoo and Looksmart web directories as described in \cite{taxme,taxme2}.
+The key idea of the data set construction methodology was to significantly
+reduce the search space for human annotators. Instead of considering the full
+mapping task which is very big (Google and Yahoo directories have up to
+$3*10^5$ nodes each: this means that the human annotators need to consider up
+to $(3*10^5)^2=9*10^{10}$ mappings), it uses semi automatic pruning techniques
+in order to significantly reduce the search space. For example, for the
+dataset described in \cite{taxme} human annotators consider only 2265 mappings
+instead of the full mapping problem.</p>
+
+<p>This year dataset is significantly extended in respect to the one exploited in OAEI-2005 \cite{oaei-2005}. 
+In particular the reference mapping contains not only positive but also negative mappings. 
+which are used to evaluate not only recall but also precision. The key difference of the reference mapping 
+\cite{taxme2} in respect to conventional ones (such as ones exploited in benchmark tests in this evaluation) is the 
+fact that it does not contain the complete set of reference mappings. 
+Instead of this the reference mapping is composed from two parts~\cite{taxme2}:
+<ul compact="1">
+<li>Representative subset of complete reference mapping. It contains the positive mappings (i.e., the mappings 
+    that hold for the matching task).</li>
+<li>Representative subset of negative mappings (i.e., the mappings
+  that does not hold for the matching task).</li>
+</ul>
+The reference mapping is composed from 2265 positive and 2374 negative mappings.   </p>
+
+<p>The dataset is presented in the same format as its predecessor in OAEI-2005. 
+The tree matching task is decomposed into set of node matching tasks where the nodes of the web directories
+were modelled as classes and classification relation connecting the nodes was
+modelled as rdfs:subClassOf relation. Therefore the matching task was
+presented as 2265+2374=4639 tasks of finding the semantic relation holding between
+pathes to root in the web directories modelled as sub class hierarchies.</p> 
+
+<p>Differently from OAEI-2005 the same dataset has been 
+presented also in form of two OWL taxonomies incorporating the node matching tasks and two OWL taxonomies incorporating 10\%
+of the matching tasks. The ultimate goal of these representations was to test scalability of the matching approaches together with 
+influence of the particular representation on the matching result. </p>
+
+<h2>Results</h2>
+
+<p>Precision, Recall and F-Measure of the systems on web directories dataset are presented on 
+Figures~\ref{fig:wd_precision}, \ref{fig:wd_recall} and \ref{fig:wd_fmeasure} respectively. </p>
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.8]{wd-2006/wd_precision}
+\end{center}
+\caption{Precision for web directories matching task}\label{fig:wd_precision}
+\end{figure}
+
+<p>Similarly with OAEI-2005 7 matching systems were evaluated on the dataset. However only one of them (Falcon)
+participated in both evaluations. The systems in general demonstrated higher results than in OAEI-2005. The average Recall 
+of the systems increased from 22.23\% to 25.82\%. The highest recall (45.47\%) was demonstrated by Falcon system what is 
+almost 50\% increase in respect to its last year result (31.17\%).</p>
+
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.8]{wd-2006/wd_recall}
+\end{center}
+\caption{Recall for web directories matching task}\label{fig:wd_recall}
+\end{figure}
+
+<p>Despite of this progress the dataset remains difficult for the matching systems. The maximum and average values for 
+Precision (40.5\% and 34.5\%), Recall (45.47\% and 25.82\%) and F-measure (42.85\% and 28,56\%) are significantly lower 
+than corresponding values in benchmark tests for example.</p>
+
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.8]{wd-2006/wd_fmeasure}
+\end{center}
+\caption{F-Measure for web directories matching task}\label{fig:wd_fmeasure}
+\end{figure}
+
+<p>Partitioning of positive and negative mappings according to the systems results are presented on Figures \ref{fig:wd_pos} and \ref{fig:wd_neg}. </p>
+
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.8]{wd-2006/wd_positive}
+\end{center}
+\caption{Partitioning of the systems results on positive mappings}\label{fig:wd_pos}
+\end{figure}
+
+<p>As from the figures
+43\% of positive mappings have not been found by any of the systems. At the same time 22\% of negative mappings 
+was found by all the matching systems (i.e., all the matching systems mistakenly returned them as positive). 
+Moreover only 10\% of positive mappings were found by all the matching systems.</p>
+
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.8]{wd-2006/wd_negative}
+\end{center}
+\caption{Partitioning of the systems results on negative mappings}\label{fig:wd_neg}
+\end{figure}
+
+<h2>Comments</h2>
+
+<p>6 out of 7 systems participated in the evaluation presented their results only for one of the dataset representations, namely for the representation composed from 4639 node matching tasks. Only one system (H-Match) presented the results also for the other representations.
+This can be interpreted as a sign of poor scalability of the systems participating in the evaluation.</p>
+
+<p>Blind evaluation declined for some of the systems possibility to improve their final results after preliminary results 
+disclosure. For example, the final results of COMA and prior matching systems were slightly lower then their preliminary
+results. The final f-measure of coma dropped from 32.56\% to 28.84\% while f-measure of prior dropped from 28.32\% to 28.29\%.</p>
+
+  <center><img width="80%" scale=".05" src="directory/results.jpg"/></center>
+
+<hr />
+<small>
+<center>http://oaei.ontologymatching.org/2006/results/directory</center>
+<hr />
+$Id: index.html,v 1.3 2006/10/21 16:54:00 euzenat Exp euzenat $
+</small>
+
+</body></html>
+
