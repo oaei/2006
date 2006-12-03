@@ -4,7 +4,12 @@
 </head>
 <body>
 
-<a href=".."><img width="20%" border="0" src="../../../oaei.jpg" align="right" /></a>
+<a href=".."><img width="20%" border="0" src="../../../oaei.jpg"
+		  align="right" /></a>
+
+<table border="1"><tr><td bgcolor="orange"><b>Note:</b>The first results provided at the Ontology matching workshop
+  and reproduced in its proceedings on CD-Rom were incorrect as far as
+  line 2xx of Table 1 and Table 2 were concerned.</td></tr></table>
 
 <h1>Benchmark results</h1>
 
@@ -33,7 +38,7 @@ degrades with "real world" 3xx series. No system had strictly lower performance 
 
 <p>The results have also been compared with the three measures proposed in [Ehrig2005a] last year (symmetric, effort-based and oriented). These are generalisation
 of precision and recall in order to better discriminate systems that slightly miss the target from those which are grossly wrong.
-The three measures provide the same results. This is not really surprising given the closeness of these
+In the present case, the three measures provide the same results. This is not really surprising given the closeness of these
 measures. As expected, they can only improve over traditional precision and recall. The improvement affects
 all the algorithms, but this is not always strong enough for being
   reflected in the aggregated results (the variations can be observed
@@ -120,26 +125,26 @@ Moreover, the new measures do not dramatically change the evaluation of the part
 
 <tr><td>2xx</td><td>1.00</td>
 <td>1.00</td>
+<td>0.90</td>
+<td>0.49</td>
 <td>0.94</td>
-<td>0.67</td>
-<td>0.94</td>
-<td>0.89</td>
-<td>0.99</td>
-<td>0.97</td>
-<td>0.99</td>
-<td>0.67</td>
-<td>0.97</td>
-<td>0.97</td>
-<td>0.84</td>
-<td>0.70</td>
-<td>0.50</td>
-<td>0.98</td>
-<td>0.94</td>
-<td>0.69</td>
+<td>0.64</td>
 <td>0.96</td>
-<td>0.79</td>
-<td>1.00</td>
-<td>0.98</td>
+<td>0.82</td>
+<td>0.99</td>
+<td>0.49</td>
+<td>0.91</td>
+<td>0.85</td>
+<td>0.83</td>
+<td>0.51</td>
+<td>0.20</td>
+<td>0.86</td>
+<td>0.93</td>
+<td>0.51</td>
+<td>0.95</td>
+<td>0.58</td>
+<td>0.97</td>
+<td>0.87</td>
 </tr>
 
 <tr bgcolor="lightblue"><td>3xx</td><td>1.00</td>
@@ -232,7 +237,7 @@ Moreover, the new measures do not dramatically change the evaluation of the part
 
 </tbody></table>
 
-Means of results obtained by participants on the benchmark test case
+Table 1: Means of results obtained by participants on the benchmark test case
 (corresponding to harmonic means). The full results are available <a href="results.html">here</a>.</p>
 
 <p>All algorithms have their better score with the 1xx test series;
@@ -242,24 +247,39 @@ there is no particular order between the two other series. Again, it is more int
 
 <p>This year the apparently best algorithms provided their results with confidence measures. It is thus possible to draw precision/recall curves in order to compare them.</p>
 
-<p>We provide in the following figure, the precision and recall graphs of this year. 
-They involve only the results of participants who provided confidence measures different of 1 or 0. This graph has been drawn with only technical adaptation of the one used for TREC.
-Moreover, for reason of time these graphs have been computed by averaging the graphs of each tests (instead to pure precision and recall).</p>
+<p>We provide in Figure&nbsp;1, the precision and recall graphs of this year. 
+They involve only the results of participants who provided confidence
+  measures different of 1 or 0. They also feature the results for edit
+  distances on class names (edna) and the results of Falcon last year
+  (falcon-2005). Note that the graph for falcon2005 is not really
+  accurate (since falcon2005 provided 1/0 alignments last year).
+ This graph has been drawn with only
+  technical adaptation of the one used for TREC.
+Moreover, for reason of time these graphs have been computed by
+  averaging the graphs of each tests (instead to pure precision and
+  recall).</p> 
 
 <p align="center">
 <img src="prgraph.png" width="70%"/><br />
-Precision/recall graphs between the system which provided confidence
+Figure 1: Precision/recall graphs between the system which provided confidence
 values in their results.
 </p>
 
+<p>Contrary to last year, we have three systems competing at the
+  higest level (falcon, coma and RiMOM) and a gap between these and
+  the next systems. No system is significantly
+  outperformed by standard edit distance (edna).</p>
+
 <h2>Comparison with previous years</h2>
 
-<p>Contrary to last year, we have three systems competing at the higest level (falcon, coma and RiMOM) and no system is
-significantly outperformed by standard edit distance (edna). The best systems are at the level of last year's best system (falcon).
-Note that the graph for falcon2005 is not really accurate (since falcon2005 provided 1/0 alignments last year).</p>
+<p>On the basis of the 2004 tests, the three best systems (falcon,
+  coma and RiMOM) arrive at the level of last year's best system
+  (falcon). However, no system outperform it (see Table&nbsp;2).</p>
 
-<p>Unfortunately no representant of the group of systems that followed falcon last year is present this year. Like last year we have compared the results of this year's systems with the previous years on the basis of the 2004 tests (Table~\ref{tab:b2004}). The surprise here is that this year participants
-perform worse than last year (on the subpart of 2004 tests). However, this is not corroborated by the precision/recall graphs: it seems that they perform worse on those tests used in 2004 but better overall.</p>
+<p>Unfortunately no representant of the group of systems that followed
+  falcon last year is present this year. Like last year we have
+  compared the results of this year's systems with the previous years
+  on the basis of the 2004 tests.</p>
 
 <p align="center">
 <table border='2' frame='sides' rules='groups'>
@@ -285,18 +305,22 @@ perform worse than last year (on the subpart of 2004 tests). However, this is no
 <tr><td>test</td>
 <td>Prec.</td><td>Rec.</td><td>Prec.</td><td>Rec.</td><td>Prec.</td><td>Rec.</td><td>Prec.</td><td>Rec.</td><td>Prec.</td><td>Rec.</td><td>Prec.</td><td>Rec.</td>
 <tr><td>1xx</td><td>0.99</td><td>1.00</td><td>0.99</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
-<tr bgcolor="lightblue"><td>2xx</td><td>0.93</td><td>0.84</td><td>0.98</td><td>0.72</td><td>0.98</td><td>0.97</td><td>0.97</td><td> 0.87</td><td> 0.91</td><td> 0.85</td><td> 0.96</td><td> 0.82</td></tr>
+<tr bgcolor="lightblue"><td>2xx</td><td>0.93</td><td>0.84</td><td>0.98</td><td>0.72</td><td>0.98</td><td>0.97</td><td>1.00</td><td> 0.98</td><td> 0.97</td><td> 0.97</td><td> 0.99</td><td> 0.97</td></tr>
 <tr><td>3xx</td><td>0.60</td><td>0.72</td><td>0.93</td><td>0.74</td><td>0.93</td><td>0.83</td><td>0.83</td><td>0.82</td><td>0.89</td><td> 0.78</td><td> 0.84</td><td> 0.69</td></tr>
-<tr bgcolor="yellow"><td>H-means</td><td>0.88</td><td>0.85</td><td>0.98</td><td>0.77</td><td>0.97</td><td>0.96</td><td> 0.96</td><td> 0.88</td><td> 0.92</td><td> 0.86</td><td> 0.96</td><td> 0.83</td></tr>
+<tr bgcolor="yellow"><td>H-means</td><td>0.88</td><td>0.85</td><td>0.98</td><td>0.77</td><td>0.97</td><td>0.96</td><td> 0.97</td><td> 0.96</td><td> 0.97</td><td> 0.95</td><td> 0.98</td><td> 0.94</td></tr>
 </table>
-Evolution of the best scores over the years (on the basis of 2004 tests).
+Table 2: Evolution of the best scores over the years (on the basis of 2004 tests).
 </p>
+
+<h2>References</h2>
+
+<p>[Ehrig&nbsp;2005] Marc Ehrig and Jérôme Euzenat. Relaxed precision and recall for ontology matching. In Ben Ashpole, Jérôme Euzenat, Marc Ehrig, and Heiner Stuckenschmidt, editors, Proc. K-Cap 2005 workshop on Integrating ontology, Banff (CA), pages 25-32, 2005.</p>
 
 <hr />
 <small>
 <center>http://oaei.ontologymatching.org/2006/results/benchmarks</center>
 <hr />
-$Id: index.html,v 1.4 2006/10/21 20:08:44 euzenat Exp euzenat $
+$Id: index.html,v 1.5 2006/10/24 11:17:24 euzenat Exp euzenat $
 </small>
 
 </body></html>
