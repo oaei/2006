@@ -1,5 +1,5 @@
 #!/bin/sh
-# $Id: make.sh,v 1.24 2006/08/23 10:59:05 euzenat Exp euzenat $
+# $Id: make.sh,v 1.25 2006/08/23 11:05:04 euzenat Exp $
 # XSLT based test generation.
 # //pass1: generate test files
 # //pass2: fix URI
