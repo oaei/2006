@@ -1,0 +1,66 @@
+<!doctype html public "-//W3C//DTD HTML 4.0//EN">
+<html>
+<head>
+ <!--link rel=StyleSheet href="ontofarm.css" type="text/css" title="ontofarm"/-->
+ <title>Consensus workshop: results</title>
+ <meta http-equiv="Content-type" content="text/html; charset=windows-1250"/>
+</head>
+<body>
+<a href="http://oaei.ontologymatching.org/2006/newindex.html"><img src="../../../oaei.jpg" alt="Ontology Alignment Evaluation Initiative" align="right" border="0" width="20%"/></a>
+<H1>Consensus workshop: results</H1>
+<p>Final results have been presented at <a href="http://om2006.ontologymatching.org/">Ontology Matching workshop 2006</a> during so-called 'Consensus building workshop'. 
+During presentation, 'controversial' mappings have been argued. Argumentation process is now under processing.<br>
+Presentation from 'Consensus building workshop' is <a href="Consworko.ppt">here</a>. 
+<!-- <b>Finally, we would like to get from you several alignment files each contains
+the mappings between two ontologies.</b> -->
+<a name="eval"><h2>Evaluation</h2></a>
+According to the nature of this track, we are mainly interested in some 
+"interesting" mappings ("nuggets"). Although traditional evaulation was not 
+our intention, we made some sort of evaluation as a side-effect of processing 
+results from our six participants. 
+All the statistics as well as precision and recall have been provisionally made by track organisers, who can
+often be subjective; the focus of the track is on interesting individual
+alignments and repeated patterns rather than on precision/recall figures.
+<br>
+<br>
+<img src="summ10.png">
+<br>
+<br>
+The abovementioned table encompasses several numerical statistics related to the results of six participants, called according to  
+name of their systems (Automs, Coma++, OWL-CtxMatch, Falcon, HMatch and RiMOM). Finally, there is row with overall statistics. 
+In the following, columns are explained:
+<ul>
+<li><b>measure</b> shows whether mapping is strictly true/false or is scaled between 0 and 1,</li>
+<li><b># alignments</b> shows number of alignments per one system,</li>
+<li><b># mappings</b> shows number of all mappings which have been included in "assessment,"</li>
+<li><b># correct</b> shows number of correct mappings, in other words, it is number of true positive mappings,</li>
+<li><b># uniq correct</b> shows number of unique correct mappings, 
+ie. o1:entity1 o2:entity2 was counted once if at least one system include it in its result. 
+Also o1:entity1 o2:entity2 and o2:entity2 o1:entity1 was taken as the same one,</li>
+<li><b># interesting</b> shows number of "interesting" correct mappings, these mappings are correspondences which is not so easy to find at first sight (due to eg. string-based approach is not enough),</li>
+<li><b># incorrect</b> shows number of incorrect mappings, ie. false positive mappings,</li>
+<li><b># subsumptions</b> shows number of mappings which have been wrong classified as equivalence, but it should be in 
+correspondence with relation of subsumption, in arbitrary direction,</li>
+<li><b># siblings</b> shows number of mappings which have been wrong classified as equivalence, but mapped elements are rather siblings,</li>
+<li><b># inversion</b> shows number of mappings which have been wrong classified as equivalence, but mapped relations are rather inverse than equivalent,</li>
+<li><b># relClass</b> shows number of mappings which is mapping between class and relation or vice versa,</li>
+<li><b># int FP</b> shows number of "interesting" incorrect mappings, ie. "interesting" false positive mappings.
+These mappings are incorrect correspondences which do not belong to any abovementioned groups (eg. subsumptions, siblings, etc.),</li>
+<li><b># unclear</b> shows number of unclear mappings where evaluator has not been able to decide whether mapping is correct or not.</li>
+</ul>
+The following columns are dealing with measure of precision and recall:
+<ul>
+<li><b>precision (P)</b> is computed as ratio of the number of all correct mappings to the number of all mappings,</li>
+<li><b>rrecall (rR)</b> is computed as ratio of the number of all unique correct mappings (sum of all unique correct mappings per one system) to the number of all unique correct mappings found by any of systems (per all systems). 
+This is our "relative" recall.</li>
+</ul>
+Additional comments:
+<ul>
+<li>in the case of HMatch system, 4529 relations with measure of similarity 0.64 were not included in assessment to make results manually processable,</b></li>
+<li>in the case of RiMOM system, mapping with measure higher than 0.199 were included in assessment. Number of mappings with measure of similarity lower than 0.199 or equal is 2477,</b></li>
+<li>in the right-hand corner is stated the number of all unique correct mappings which is useful for our realtive (approximative) assessment of recall.</b></li>
+</ul>
+<HR>
+<CENTER><SMALL>http://oaei.ontologymatching.org/2006/results/conference/</SMALL></CENTER>
+</body>
+</html>

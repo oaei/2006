@@ -1,0 +1,170 @@
+
+<!-- Processed by Id: cwm.py,v 1.164 2004/10/28 17:41:59 timbl Exp -->
+<!--     using base file:/Users/wrvhage/Desktop/Research/OAEI 2006/SampleRecall/rodents_recall.ttl-->
+
+
+<rdf:RDF xmlns="http://www.w3.org/2004/02/skos/mapping#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Agouti">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25291"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Apodemus">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#mice"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Arvicolinae">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#voles"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Bandicota">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Bandicota"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Castoridae">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_854"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Caviidae">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#guinea_pigs"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Cricetinae">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#hamsters"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Cricetomyinae">
+        <narrowMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Cricetomys"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Cricetomys">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Cricetomys"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Dasyproctidae">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25291"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Echimyidae">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Erethizontidae">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6119"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Geomyidae">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#gophers"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Gerbillinae">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#gerbils"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Heteromyidae">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Hydrochaeridae">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Hydrochaeris_hydrochaeris">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Hystricidae">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6119"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Lemmus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15597"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Murinae">
+        <narrowMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#gerbils"/>
+        <narrowMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#mice"/>
+        <narrowMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#rats"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Mus">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#mice"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Myocastor_coypus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1941"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Myoxidae">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Ondatra">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5008"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Rattus">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#rats"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Sigmodon">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Sigmodontinae">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Spalacinae">
+        <broadMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Thryonomys">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Thryonomys"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chinchillas">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#chinchillas"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gerbils">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#gerbils"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gophers">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#gophers"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#guinea_pigs">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#guinea_pigs"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hamsters">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#hamsters"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mice">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#mice"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rats">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#rats"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rodents">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#Rodentia"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#squirrels">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#squirrels"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#voles">
+        <exactMatch rdf:resource="http://agclass.nal.usda.gov/nalt/2006.xml#voles"/>
+    </rdf:Description>
+</rdf:RDF>

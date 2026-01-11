@@ -1,0 +1,129 @@
+
+<!-- Processed by Id: cwm.py,v 1.164 2004/10/28 17:41:59 timbl Exp -->
+<!--     using base file:/Users/wrvhage/Desktop/Research/OAEI 2006/SampleRecall/animal_health_recall.ttl-->
+
+
+<rdf:RDF xmlns="http://www.w3.org/2004/02/skos/mapping#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_health">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_431"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_parasites_and_pests">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16195"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5574"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_parasitic_nematodes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5112"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_pathogenic_bacteria">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_765"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_pathogenic_fungi">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3145"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_pathogens">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5630"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_stress">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7452"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bee_viruses">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3928"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cytoplasmic_polyhedrosis_viruses">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6504"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#entomopathogenic_bacteria">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34819"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#entomopathogenic_fungi">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2587"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#entomopathogenic_nematodes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24862"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#entomopathogenic_protozoa">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6268"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#entomopathogens">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_920"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fish_health">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_431"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fish_kills">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_431"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#flukes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7889"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gastrointestinal_nematodes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5112"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#heartworms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2325"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#helminths">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3549"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#herd_health">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_431"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hookworms">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31125"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#insect_viruses">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3928"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#invertebrate_viruses">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3928"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#keratinophilic_fungi">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2195"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#liver_flukes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31985"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lung_flukes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31995"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lungworms">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31125"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tapeworms">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1481"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vertebrate_viruses">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32849"/>
+    </rdf:Description>
+</rdf:RDF>

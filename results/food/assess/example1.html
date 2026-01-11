@@ -1,0 +1,1170 @@
+<html>
+<head>
+<title>OAEI 2006 Thesaurus Mapping Task - Assessment Tool</title>
+<link href="oaei.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<form name="assessment_form" method="post" action="http://prauw.cs.vu.nl/~wrvhage/cgi-bin/logger.cgi">
+<h1>Instructions</h1><div class="howto"><img class="matchpic" src="match.png"/>
+<table>
+<tr><td class="point"><img src="oneimg.png"/></td><td>Decide if the relation specified above the arrow (between the two green boxes) holds between the two <span class="focus">bold</span> concepts.<br/><ul><li>If the relation holds, skip point 2, go straight to point 3.</li><li>If it does not hold, go to point 2.</li></ul><br/></td></tr><tr><td class="point"><img src="twoimg.png"/></td><td>Try to specify an alternative relation, either by changing the relation type, or the concepts.<br/><ul><li>If possible, select "exactMatch" and specify the proper concepts between which the "exactMatch" relation holds.</li><li>Otherwise, select "broadMatch" or "narrowMatch" and specify the proper concepts which that relation holds.</li></ul><br/></td></tr><tr><td class="point"><img src="threeimg.png"/></td><td><ul><li>If the relation holds and you arrived here from point 1, select "true".</li><li>If the relation does not hold, but if you successfully selected an alternative relation (at point 2) that does hold, also select "true".</li><li>If the relation does not hold and no correct alternative could be found at point 2, select "false".</li></ul><br/>Continue with the next mapping.<br/></td></tr></table></div>
+<h1>Mapping Assessment</h1><div class="row1"><table>
+<tr>
+<td rowspan="4" id="done1" class="done">1</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Rhopalosiphum<br/>
+. . . <span class="focus">Rhopalosiphum padi</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Rhopalosiphum<br/>
+. . . <span class="focus">Rhopalosiphum padi</span><br/>
+&nbsp; &nbsp; &nbsp; alt: bird cherry-oat aphid<br/></td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping1_entity1" onchange="javascript:if(document.all){document.all.done1.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done1').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30786">Rhopalosiphum padi</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. Aphididae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_6577">. . Rhopalosiphum</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30786">. . . Rhopalosiphum padi</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping1_relation"> onchange="javascript:if(document.all){document.all.done1.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done1').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping1_entity2" onchange="javascript:if(document.all){document.all.done1.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done1').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Rhopalosiphum_padi">Rhopalosiphum padi</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. Aphididae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Rhopalosiphum">. . Rhopalosiphum</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Rhopalosiphum_padi">. . . Rhopalosiphum padi</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping1_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done1.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done1').style.backgroundColor='#F00';}}else{if(document.all){document.all.done1.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done1').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping1-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done2" class="done">2</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Nasonovia</span><br/>
+. . . . Nasonovia ribisnigri<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Nasonovia</span><br/>
+. . . . Nasonovia ribisnigri<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping2_entity1" onchange="javascript:if(document.all){document.all.done2.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done2').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_5072">Nasonovia</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_5072">. . . Nasonovia</option>
+<option value="http://www.fao.org/aos/agrovoc#c_31232">. . . . Nasonovia ribisnigri</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping2_relation"> onchange="javascript:if(document.all){document.all.done2.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done2').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping2_entity2" onchange="javascript:if(document.all){document.all.done2.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done2').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Nasonovia">Nasonovia</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Nasonovia">. . . Nasonovia</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Nasonovia_ribisnigri">. . . . Nasonovia ribisnigri</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping2_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done2.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done2').style.backgroundColor='#F00';}}else{if(document.all){document.all.done2.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done2').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping2-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done3" class="done">3</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Adelgidae<br/>
+. . . <span class="focus">Pineus</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Adelgidae<br/>
+. . . <span class="focus">Pineus</span><br/>
+. . . . Pineus pini<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping3_entity1" onchange="javascript:if(document.all){document.all.done3.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done3').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_13396">Pineus</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_119">. . Adelgidae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_13396">. . . Pineus</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping3_relation"> onchange="javascript:if(document.all){document.all.done3.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done3').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping3_entity2" onchange="javascript:if(document.all){document.all.done3.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done3').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Pineus">Pineus</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelgidae">. . Adelgidae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Pineus">. . . Pineus</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Pineus_pini">. . . . Pineus pini</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping3_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done3.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done3').style.backgroundColor='#F00';}}else{if(document.all){document.all.done3.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done3').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping3-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done4" class="done">4</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Brachycolus</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Brachycolus</span><br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping4_entity1" onchange="javascript:if(document.all){document.all.done4.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done4').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30768">Brachycolus</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30768">. . . Brachycolus</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping4_relation"> onchange="javascript:if(document.all){document.all.done4.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done4').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping4_entity2" onchange="javascript:if(document.all){document.all.done4.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done4').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Brachycolus">Brachycolus</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Brachycolus">. . . Brachycolus</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping4_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done4.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done4').style.backgroundColor='#F00';}}else{if(document.all){document.all.done4.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done4').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping4-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done5" class="done">5</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Brevicoryne<br/>
+. . . <span class="focus">Brevicoryne brassicae</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Brevicoryne<br/>
+. . . <span class="focus">Brevicoryne brassicae</span><br/>
+&nbsp; &nbsp; &nbsp; alt: cabbage aphid<br/></td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping5_entity1" onchange="javascript:if(document.all){document.all.done5.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done5').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30769">Brevicoryne brassicae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. Aphididae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_1083">. . Brevicoryne</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30769">. . . Brevicoryne brassicae</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping5_relation"> onchange="javascript:if(document.all){document.all.done5.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done5').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping5_entity2" onchange="javascript:if(document.all){document.all.done5.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done5').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Brevicoryne_brassicae">Brevicoryne brassicae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. Aphididae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Brevicoryne">. . Brevicoryne</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Brevicoryne_brassicae">. . . Brevicoryne brassicae</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping5_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done5.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done5').style.backgroundColor='#F00';}}else{if(document.all){document.all.done5.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done5').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping5-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done6" class="done">6</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+. Animals<br/>
+. . Aphidoidea<br/>
+. . . <span class="focus">Adelgidae</span><br/>
+. . . . Adelges<br/>
+. . . . Dreyfusia<br/>
+. . . . Gilletteella<br/>
+. . . . Pineus<br/>
+. . . . Sacchiphantes<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Homoptera<br/>
+. Sternorrhyncha<br/>
+. . Aphidoidea<br/>
+. . . <span class="focus">Adelgidae</span><br/>
+&nbsp; &nbsp; &nbsp; alt: adelgids<br/>. . . . Pineus<br/>
+. . . . Gilletteella<br/>
+. . . . Sacchiphantes<br/>
+. . . . Adelges<br/>
+. . . . Dreyfusia<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping6_entity1" onchange="javascript:if(document.all){document.all.done6.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done6').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_119">Adelgidae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">. Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. . Aphidoidea</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_119">. . . Adelgidae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_8616">. . . . Adelges</option>
+<option value="http://www.fao.org/aos/agrovoc#c_10460">. . . . Dreyfusia</option>
+<option value="http://www.fao.org/aos/agrovoc#c_11150">. . . . Gilletteella</option>
+<option value="http://www.fao.org/aos/agrovoc#c_13396">. . . . Pineus</option>
+<option value="http://www.fao.org/aos/agrovoc#c_14021">. . . . Sacchiphantes</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping6_relation"> onchange="javascript:if(document.all){document.all.done6.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done6').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping6_entity2" onchange="javascript:if(document.all){document.all.done6.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done6').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelgidae">Adelgidae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Homoptera">Homoptera</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">. Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. . Aphidoidea</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelgidae">. . . Adelgidae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Pineus">. . . . Pineus</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Gilletteella">. . . . Gilletteella</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sacchiphantes">. . . . Sacchiphantes</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelges">. . . . Adelges</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Dreyfusia">. . . . Dreyfusia</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping6_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done6.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done6').style.backgroundColor='#F00';}}else{if(document.all){document.all.done6.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done6').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping6-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done7" class="done">7</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Aphis<br/>
+. . . <span class="focus">Aphis nasturtii</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Aphis (Aphididae)<br/>
+. . . <span class="focus">Aphis nasturtii</span><br/>
+&nbsp; &nbsp; &nbsp; alt: buckthorn aphid<br/></td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping7_entity1" onchange="javascript:if(document.all){document.all.done7.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done7').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30763">Aphis nasturtii</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. Aphididae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_526">. . Aphis</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30763">. . . Aphis nasturtii</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping7_relation"> onchange="javascript:if(document.all){document.all.done7.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done7').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping7_entity2" onchange="javascript:if(document.all){document.all.done7.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done7').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphis_nasturtii">Aphis nasturtii</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. Aphididae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphis_(Aphididae)">. . Aphis (Aphididae)</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphis_nasturtii">. . . Aphis nasturtii</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping7_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done7.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done7').style.backgroundColor='#F00';}}else{if(document.all){document.all.done7.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done7').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping7-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done8" class="done">8</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Diuraphis</span><br/>
+. . . . Diuraphis noxia<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Diuraphis</span><br/>
+. . . . Diuraphis noxia<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping8_entity1" onchange="javascript:if(document.all){document.all.done8.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done8').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30771">Diuraphis</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30771">. . . Diuraphis</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30772">. . . . Diuraphis noxia</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping8_relation"> onchange="javascript:if(document.all){document.all.done8.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done8').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping8_entity2" onchange="javascript:if(document.all){document.all.done8.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done8').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Diuraphis">Diuraphis</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Diuraphis">. . . Diuraphis</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Diuraphis_noxia">. . . . Diuraphis noxia</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping8_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done8.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done8').style.backgroundColor='#F00';}}else{if(document.all){document.all.done8.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done8').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping8-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done9" class="done">9</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Phylloxeridae<br/>
+. . Viteus<br/>
+. . . <span class="focus">Viteus vitifoliae</span><br/>
+&nbsp; &nbsp; &nbsp; alt: Daktulosphaira vitifoliae,<br/>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Phylloxera vastatrix,<br/>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Phylloxera vitifoliae<br/></td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Phylloxeridae<br/>
+. . Viteus<br/>
+. . . <span class="focus">Viteus vitifoliae</span><br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping9_entity1" onchange="javascript:if(document.all){document.all.done9.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done9').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30798">Viteus vitifoliae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_5824">. Phylloxeridae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_8276">. . Viteus</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30798">. . . Viteus vitifoliae</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping9_relation"> onchange="javascript:if(document.all){document.all.done9.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done9').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping9_entity2" onchange="javascript:if(document.all){document.all.done9.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done9').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Viteus_vitifoliae">Viteus vitifoliae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Phylloxeridae">. Phylloxeridae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Viteus">. . Viteus</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Viteus_vitifoliae">. . . Viteus vitifoliae</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping9_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done9.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done9').style.backgroundColor='#F00';}}else{if(document.all){document.all.done9.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done9').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping9-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done10" class="done">10</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Brachycorynella</span><br/>
+. . . . Brachycorynella asparagi<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Brachycorynella</span><br/>
+. . . . Brachycorynella asparagi<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping10_entity1" onchange="javascript:if(document.all){document.all.done10.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done10').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_34420">Brachycorynella</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_34420">. . . Brachycorynella</option>
+<option value="http://www.fao.org/aos/agrovoc#c_33922">. . . . Brachycorynella asparagi</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping10_relation"> onchange="javascript:if(document.all){document.all.done10.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done10').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping10_entity2" onchange="javascript:if(document.all){document.all.done10.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done10').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Brachycorynella">Brachycorynella</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Brachycorynella">. . . Brachycorynella</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Brachycorynella_asparagi">. . . . Brachycorynella asparagi</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping10_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done10.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done10').style.backgroundColor='#F00';}}else{if(document.all){document.all.done10.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done10').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping10-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done11" class="done">11</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Uroleucon</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Uroleucon</span><br/>
+&nbsp; &nbsp; &nbsp; alt: Dactynotus<br/></td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping11_entity1" onchange="javascript:if(document.all){document.all.done11.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done11').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30793">Uroleucon</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30793">. . . Uroleucon</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping11_relation"> onchange="javascript:if(document.all){document.all.done11.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done11').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping11_entity2" onchange="javascript:if(document.all){document.all.done11.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done11').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Uroleucon">Uroleucon</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Uroleucon">. . . Uroleucon</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping11_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done11.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done11').style.backgroundColor='#F00';}}else{if(document.all){document.all.done11.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done11').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping11-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done12" class="done">12</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Toxoptera</span><br/>
+. . . . Toxoptera aurantii<br/>
+. . . . Toxoptera citricidus<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Toxoptera</span><br/>
+. . . . Toxoptera citricida<br/>
+. . . . Toxoptera aurantii<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping12_entity1" onchange="javascript:if(document.all){document.all.done12.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done12').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_7832">Toxoptera</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_7832">. . . Toxoptera</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30791">. . . . Toxoptera aurantii</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30792">. . . . Toxoptera citricidus</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping12_relation"> onchange="javascript:if(document.all){document.all.done12.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done12').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping12_entity2" onchange="javascript:if(document.all){document.all.done12.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done12').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Toxoptera">Toxoptera</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Toxoptera">. . . Toxoptera</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Toxoptera_citricida">. . . . Toxoptera citricida</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Toxoptera_aurantii">. . . . Toxoptera aurantii</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping12_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done12.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done12').style.backgroundColor='#F00';}}else{if(document.all){document.all.done12.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done12').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping12-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done13" class="done">13</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Myzus<br/>
+. . . <span class="focus">Myzus nicotianae</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Myzus<br/>
+. . . <span class="focus">Myzus nicotianae</span><br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping13_entity1" onchange="javascript:if(document.all){document.all.done13.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done13').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_34686">Myzus nicotianae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. Aphididae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_5060">. . Myzus</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_34686">. . . Myzus nicotianae</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping13_relation"> onchange="javascript:if(document.all){document.all.done13.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done13').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping13_entity2" onchange="javascript:if(document.all){document.all.done13.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done13').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Myzus_nicotianae">Myzus nicotianae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. Aphididae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Myzus">. . Myzus</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Myzus_nicotianae">. . . Myzus nicotianae</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping13_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done13.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done13').style.backgroundColor='#F00';}}else{if(document.all){document.all.done13.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done13').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping13-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done14" class="done">14</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Adelgidae<br/>
+. . . <span class="focus">Adelges</span><br/>
+&nbsp; &nbsp; &nbsp; alt: Chermes<br/></td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Adelgidae<br/>
+. . . <span class="focus">Adelges</span><br/>
+&nbsp; &nbsp; &nbsp; alt: Chermes<br/>. . . . Adelges tsugae<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping14_entity1" onchange="javascript:if(document.all){document.all.done14.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done14').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_8616">Adelges</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_119">. . Adelgidae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_8616">. . . Adelges</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping14_relation"> onchange="javascript:if(document.all){document.all.done14.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done14').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping14_entity2" onchange="javascript:if(document.all){document.all.done14.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done14').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelges">Adelges</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelgidae">. . Adelgidae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelges">. . . Adelges</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Adelges_tsugae">. . . . Adelges tsugae</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping14_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done14.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done14').style.backgroundColor='#F00';}}else{if(document.all){document.all.done14.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done14').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping14-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done15" class="done">15</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Drepanosiphum</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Drepanosiphum</span><br/>
+. . . . Drepanosiphum platanoidis<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping15_entity1" onchange="javascript:if(document.all){document.all.done15.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done15').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30773">Drepanosiphum</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30773">. . . Drepanosiphum</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping15_relation"> onchange="javascript:if(document.all){document.all.done15.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done15').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping15_entity2" onchange="javascript:if(document.all){document.all.done15.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done15').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Drepanosiphum">Drepanosiphum</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Drepanosiphum">. . . Drepanosiphum</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Drepanosiphum_platanoidis">. . . . Drepanosiphum platanoidis</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping15_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done15.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done15').style.backgroundColor='#F00';}}else{if(document.all){document.all.done15.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done15').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping15-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done16" class="done">16</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Macrosiphum<br/>
+. . . <span class="focus">Macrosiphum rosae</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Macrosiphum<br/>
+. . . <span class="focus">Macrosiphum rosae</span><br/>
+&nbsp; &nbsp; &nbsp; alt: rose aphid<br/></td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping16_entity1" onchange="javascript:if(document.all){document.all.done16.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done16').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30777">Macrosiphum rosae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. Aphididae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_4503">. . Macrosiphum</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30777">. . . Macrosiphum rosae</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping16_relation"> onchange="javascript:if(document.all){document.all.done16.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done16').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping16_entity2" onchange="javascript:if(document.all){document.all.done16.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done16').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Macrosiphum_rosae">Macrosiphum rosae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. Aphididae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Macrosiphum">. . Macrosiphum</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Macrosiphum_rosae">. . . Macrosiphum rosae</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping16_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done16.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done16').style.backgroundColor='#F00';}}else{if(document.all){document.all.done16.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done16').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping16-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done17" class="done">17</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Psylloidea<br/>
+. . Psyllidae<br/>
+. . . <span class="focus">Heteropsylla</span><br/>
+. . . . Heteropsylla cubana<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Psylloidea<br/>
+. . Psyllidae<br/>
+. . . <span class="focus">Heteropsylla</span><br/>
+. . . . Heteropsylla cubana<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping17_entity1" onchange="javascript:if(document.all){document.all.done17.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done17').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_33361">Heteropsylla</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30830">. Psylloidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_27320">. . Psyllidae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_33361">. . . Heteropsylla</option>
+<option value="http://www.fao.org/aos/agrovoc#c_33362">. . . . Heteropsylla cubana</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping17_relation"> onchange="javascript:if(document.all){document.all.done17.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done17').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping17_entity2" onchange="javascript:if(document.all){document.all.done17.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done17').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Heteropsylla">Heteropsylla</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Psylloidea">. Psylloidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Psyllidae">. . Psyllidae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Heteropsylla">. . . Heteropsylla</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Heteropsylla_cubana">. . . . Heteropsylla cubana</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping17_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done17.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done17').style.backgroundColor='#F00';}}else{if(document.all){document.all.done17.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done17').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping17-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done18" class="done">18</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Amphorophora</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Aphididae<br/>
+. . . <span class="focus">Amphorophora</span><br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping18_entity1" onchange="javascript:if(document.all){document.all.done18.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done18').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30758">Amphorophora</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. . Aphididae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30758">. . . Amphorophora</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping18_relation"> onchange="javascript:if(document.all){document.all.done18.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done18').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping18_entity2" onchange="javascript:if(document.all){document.all.done18.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done18').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Amphorophora">Amphorophora</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. . Aphididae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Amphorophora">. . . Amphorophora</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping18_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done18.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done18').style.backgroundColor='#F00';}}else{if(document.all){document.all.done18.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done18').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping18-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row1"><table>
+<tr>
+<td rowspan="4" id="done19" class="done">19</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Therioaphis<br/>
+. . . <span class="focus">Therioaphis trifolii</span><br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Aphidoidea<br/>
+. Aphididae<br/>
+. . Therioaphis<br/>
+. . . <span class="focus">Therioaphis trifolii</span><br/>
+&nbsp; &nbsp; &nbsp; alt: yellow clover aphid<br/>. . . . Therioaphis trifolii form maculata<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping19_entity1" onchange="javascript:if(document.all){document.all.done19.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done19').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_30790">Therioaphis trifolii</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_525">. Aphididae</option>
+<option value="http://www.fao.org/aos/agrovoc#c_7716">. . Therioaphis</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_30790">. . . Therioaphis trifolii</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping19_relation"> onchange="javascript:if(document.all){document.all.done19.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done19').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping19_entity2" onchange="javascript:if(document.all){document.all.done19.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done19').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Therioaphis_trifolii">Therioaphis trifolii</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphididae">. Aphididae</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Therioaphis">. . Therioaphis</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Therioaphis_trifolii">. . . Therioaphis trifolii</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Therioaphis_trifolii_form_maculata">. . . . Therioaphis trifolii form maculata</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping19_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done19.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done19').style.backgroundColor='#F00';}}else{if(document.all){document.all.done19.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done19').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping19-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<div class="row0"><table>
+<tr>
+<td rowspan="4" id="done20" class="done">20</td>
+<td class="center"><img class="oneimg" src="oneimg.png"/></td>
+<td><div class="entity1">
+Animals<br/>
+. Aphidoidea<br/>
+. . Phylloxeridae<br/>
+. . . <span class="focus">Viteus</span><br/>
+&nbsp; &nbsp; &nbsp; alt: Daktulosphaira (viteus)<br/>. . . . Viteus vitifoliae<br/>
+</td>
+<td class="center">exactMatch<br/><img class="arrowimg" src="arrowimg.png"/></td>
+<td><div class="entity2">
+Sternorrhyncha<br/>
+. Aphidoidea<br/>
+. . Phylloxeridae<br/>
+. . . <span class="focus">Viteus</span><br/>
+. . . . Viteus vitifoliae<br/>
+</td>
+</tr>
+<tr>
+<td><img class="twoimg" src="twoimg.png"/></td>
+<td class="entitysel1"><div class="entitysel">
+<select name="example.rdf_mapping20_entity1" onchange="javascript:if(document.all){document.all.done20.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done20').style.backgroundColor='#DD0';}">
+<option selected value="http://www.fao.org/aos/agrovoc#c_8276">Viteus</option>
+<option value="http://www.fao.org/aos/agrovoc#c_444">Animals</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30757">. Aphidoidea</option>
+<option value="http://www.fao.org/aos/agrovoc#c_5824">. . Phylloxeridae</option>
+<option selected value="http://www.fao.org/aos/agrovoc#c_8276">. . . Viteus</option>
+<option value="http://www.fao.org/aos/agrovoc#c_30798">. . . . Viteus vitifoliae</option>
+</select><br/>
+</td>
+<td class="relation"><div class="center">
+<select name="example.rdf_mapping20_relation"> onchange="javascript:if(document.all){document.all.done20.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done20').style.backgroundColor='#DD0';}">
+<option value="http://www.w3.org/2004/02/skos/mapping#broadMatch">broadMatch</option>
+<option value="http://www.w3.org/2004/02/skos/mapping#narrowMatch">narrowMatch</option>
+<option selected value="http://www.w3.org/2004/02/skos/mapping#exactMatch">exactMatch</option>
+</select><br/>
+<img src="arrowimg.png"/></div></td>
+<td><div class="entitysel">
+<select name="example.rdf_mapping20_entity2" onchange="javascript:if(document.all){document.all.done20.style.backgroundColor='#DD0';} if(!document.all && document.getElementById){document.getElementById('done20').style.backgroundColor='#DD0';}">
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Viteus">Viteus</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Sternorrhyncha">Sternorrhyncha</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Aphidoidea">. Aphidoidea</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Phylloxeridae">. . Phylloxeridae</option>
+<option selected value="http://agclass.nal.usda.gov/nalt/2006.xml#Viteus">. . . Viteus</option>
+<option value="http://agclass.nal.usda.gov/nalt/2006.xml#Viteus_vitifoliae">. . . . Viteus vitifoliae</option>
+</select><br/>
+</td>
+</tr>
+<tr><td><img class="threeimg" src="threeimg.png"/></td>
+<td colspan="3" class="assessment"><select name="example.rdf_mapping20_assessment" onchange="javascript:if(this.options[this.selectedIndex].value=='unknown'){if(document.all){document.all.done20.style.backgroundColor='#F00';} if(!document.all && document.getElementById){document.getElementById('done20').style.backgroundColor='#F00';}}else{if(document.all){document.all.done20.style.backgroundColor='#295';} if(!document.all && document.getElementById){document.getElementById('done20').style.backgroundColor='#295';}}">
+<option value="unknown">unknown</option>
+<option value="true">true</option>
+<option value="false">false</option>
+</select>
+<input type="hidden" name="example.rdf_mapping20-authority" value="example.rdf">
+</td></tr>
+</table></div><hr/>
+<input type="hidden" name="authority" value="example.rdf">
+<input type="hidden" name="target" value="http://prauw.cs.vu.nl/~wrvhage/oaei2006/example2.html">
+<div class="submit"><input type="submit" value="Submit"></div>
+</form>
+</body>
+</html>

@@ -1,0 +1,64 @@
+.entity1 {
+	margin-top: 10px;
+	padding: 10px 10px 10px 10px;
+	background-color: #7F7;
+	border: 2px;
+	border-style: solid;
+}
+.entity2 {
+	margin-top: 10px;
+	padding: 10px 10px 10px 10px;
+	background-color: #5C5;
+	border: 2px;
+	border-style: solid;
+}
+
+.relation, .assessment, .entitysel {
+}
+
+.entitysel1 {
+	text-align: right;
+}
+
+.done {
+	background-color: #F00;
+	color: #FFF;
+	font-size: 24pt;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+.howto {
+	background-color: #FFF;
+	margin-bottom: 50px;
+}
+td {
+	margin: 0px;
+	padding: 0px;
+	border: 0px;
+}
+table {
+	margin: 0px;
+	border: 0px;
+}
+.row0 {
+	background-color: #EEE;
+}
+.row0, .row1 {
+	margin-bottom: 30px;
+}
+.focus {
+	font-weight: bold;
+	font-size: large;
+}
+.center {
+	text-align: center;
+}
+.point {
+	vertical-align: top;
+}
+.matchpic {
+	float: right;
+}
+.oneimg, .twoimg, .threeimg {
+	vertical-align: top;
+}

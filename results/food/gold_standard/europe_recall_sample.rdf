@@ -1,0 +1,283 @@
+
+<!-- Processed by Id: cwm.py,v 1.164 2004/10/28 17:41:59 timbl Exp -->
+<!--     using base file:/Users/wrvhage/Desktop/Research/OAEI 2006/SampleRecall/europe_recall.ttl-->
+
+
+<rdf:RDF xmlns="http://www.w3.org/2004/02/skos/mapping#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Albania">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_241"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Andorra">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_403"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Austria">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_718"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Balkans">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_799"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Baltic_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#36693"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Belarus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33237"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Belgium">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_870"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Bosnia-Hercegovina">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33958"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#British_Isles">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1096"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Bulgaria">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1145"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Channel_Islands">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1497"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Croatia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33969"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Czech_Republic">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33095"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Czechoslovakia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2098"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Denmark">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2185"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Eastern_European_region">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2448"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#England">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2574"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Estonia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10672"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Europe">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2724"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Federal_Republic_of_Yugoslavia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8494"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Finland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2905"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#France">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3081"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#German_Democratic_Republic">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3244"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#German_Federal_Republic">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10767"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Germany">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#3245"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Great_Britain">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3371"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Greece">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3373"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Hungary">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3695"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Iceland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3785"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Ireland">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3948"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Irish_Republic">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3948"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Isle_of_Man">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3963"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Italy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4026"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Latvia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12103"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Liechtenstein">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4315"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Lithuania">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12204"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Luxembourg">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4471"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Macedonia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35697"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Moldova">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33245"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Monaco">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4904"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Montenegro">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37896"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Netherlands">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5142"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Northern_Ireland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5229"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Norway">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5234"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Poland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6055"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Portugal">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6124"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Romania">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6637"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Russia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33240"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#San_Marino">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6778"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Scotland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6881"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Serbia">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37896"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Siberia">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33240"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Slovakia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33096"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Slovenia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34123"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Southern_European_region">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29176"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Spain">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7273"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Sweden">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7549"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Switzerland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7558"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Turkey_(country)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8013"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#USSR">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8118"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#USSR_in_Europe">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1171"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1685"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2672"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4224"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4390"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4890"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6675"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8039"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Ukraine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15070"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#United_Kingdom">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8068"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Vatican">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3645"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Wales">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8294"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Western_European_region">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8364"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Yugoslavia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8494"/>
+    </rdf:Description>
+</rdf:RDF>

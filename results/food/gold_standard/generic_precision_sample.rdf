@@ -1,0 +1,2175 @@
+
+<!-- Processed by Id: cwm.py,v 1.164 2004/10/28 17:41:59 timbl Exp -->
+<!--     using base file:/Users/wrvhage/Desktop/Research/OAEI 2006/SampleResults/SampleGoldStandard/generic_sample.ttl-->
+
+
+<rdf:RDF xmlns="http://www.w3.org/2004/02/skos/mapping#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#American_Indians">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28915"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Americans">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_14369"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Antarctic_region">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_471"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#B-lymphocytes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4484"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Barley_yellow_dwarf_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15942"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Belarus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1171"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Blacks">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4816"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Borneo">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1017"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Bosnia-Hercegovina">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33958"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Brunei">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1125"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Burkina_Faso">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8081"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Common_Agricultural_Policy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1266"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Cyprus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2080"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Czechoslovakia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33096"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#DNA_probes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35729"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Estonia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2672"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Expanded_Food_and_Nutrition_Education_Program">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2756"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Finland">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2905"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3435"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#France">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3793"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#French_Polynesia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3094"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Grapevine_leafroll-associated_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33358"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Great_Plains_region">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33226"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#India">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3825"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Italy">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8049"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Kazakhstan">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4081"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Laos">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12076"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Latvia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4224"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Libya">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4312"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Limousin_(cattle_breed)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4345"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Mexican_Americans">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15513"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Moldova">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33245"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Netherlands_Antilles">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5143"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#North_American_Free_Trade_Agreement">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34778"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Northeastern_United_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5224"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Norwegian_Red">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5236"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Pacific_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33233"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Persian_Gulf_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5724"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Plum_pox_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32516"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Potato_leafroll_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33401"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Potato_virus_X">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34081"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Potato_virus_Y">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34083"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Recommended_Dietary_Allowances">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34090"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Republic_of_the_Congo">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1811"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Rice_yellow_mottle_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34331"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Russia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33240"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Saint_Helena">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7347"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Saint_Pierre_and_Miquelon">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7351"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Slovakia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33096"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Southeastern_United_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7261"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Southern_European_region">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29176"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Soybean_mosaic_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32598"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Sub-Saharan_Africa">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_166"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#T-lymphocytes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4484"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#TATA_box">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27583"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Tobacco_necrosis_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33436"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Torriarents">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_14931"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Ukraine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8039"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#United_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8114"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Venezuela">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7494"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Virgin_Islands_of_the_United_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8256"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Western_European_region">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8364"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Western_United_States">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6772"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#X-ray_photoelectron_spectroscopy">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28566"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Zanzibar">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7608"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#abnormal_behavior">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_20"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#actin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34984"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#adolescence">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_131"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#aerobiosis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_23988"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#aesthetics">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28627"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#agricultural_forecasts">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8486"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#agroclimatology">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1671"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#albino">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_244"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#alkali_reserve">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_87"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#alley_cropping">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33452"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ammonium_compounds">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_351"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ammonium_sulfate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_354"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#anesthetics">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_381"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_diseases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15584"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_426"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_feeding_equipment">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2839"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_fibers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_430"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_pathology">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5631"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_products">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29107"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_proteins">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_439"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#animal_welfare">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_443"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#anthropology">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7128"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#antigen-antibody_complex">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29622"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#anus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_520"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#aorta">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8948"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#apiculture">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4915"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#apnea">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6530"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#athletic_performance">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35199"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#atmospheric_disturbances">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_691"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#autoclaves">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28250"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#autumn">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_724"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#back">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_762"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#barley_products">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_822"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#benthic_organisms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8081"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#benzthiazuron">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34350"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bergamot_oranges">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9233"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#big_balers">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_793"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#biology">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2937"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#biosafety">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9000011"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#biosensors">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27470"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bioventing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8059"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#blackberries">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2232"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#blood_capillaries">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_971"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#blood_coagulation_disorders">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_964"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#blood_platelets">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6003"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#blue-stain_fungi">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32395"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bogs">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_986"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bone_fractures">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3075"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#boring_insects">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7777"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bottling">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1032"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#breads">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1071"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#breeding_season">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1080"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cabs">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7846"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#candy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1249"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cane_sugar">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7501"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cannibalism">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2840"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cantaloupes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12487"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_13178"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#carob">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9631"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cash_flow_analysis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1360"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cashew_fruit">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9647"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cashew_nuts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9647"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#castor_bean_meal">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_18705"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cations">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6461"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cauliflower">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1394"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cell_nucleus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5260"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cell_proliferation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37411"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cereal_proteins">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_23999"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cesarean_section">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1181"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chemical_oxygen_demand">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25306"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chemical_reactions">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25191"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27462"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chlorine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1568"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chromated_copper_arsenate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36716"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chromosome_transmission">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24003"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#citrus_variegated_chlorosis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36884"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#climatic_zones">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1669"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#clods">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34900"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coastal_water">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25205"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coccidiostats">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_497"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cocoa_hulls">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24831"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coffee_pulp">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1731"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#colicins">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33944"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#collectors">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16042"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coma">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2429"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#commercial_farms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1779"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#compressibility">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4683"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#conidiophores">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7326"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#conjunctiva">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2771"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#control_methods">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5728"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#controlled_traffic_systems">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37947"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cooking_stoves">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16366"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coolers">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25795"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cooperatives">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1857"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coprecipitation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28323"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#corals">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1881"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coriander_seed">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10097"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#corn_cobs">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16171"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cottonseed_meal">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35678"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#crossing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1976"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cultural_behavior">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28660"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#currants">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8379"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#days_open">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16108"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#decayed_wood">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24919"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#decontamination">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28335"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#delignification">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24137"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#dent_corn">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2187"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#deoxynivalenol">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34143"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#deterioration">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27464"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#development_policy">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2227"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#developmental_orthopedic_disease">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4767"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#diarrhea">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10363"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#diatomaceous_earth">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32658"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#digital_images">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9000033"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#direct_seeding">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25803"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#disasters">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37944"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#discing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2326"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#distress">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7452"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#dolomitic_limestone">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4342"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#draft_animals">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10457"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#drinking">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2388"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#drone_honey_bees">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2389"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#drought">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24993"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#drug_antagonism">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_465"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#drug_synergism">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16149"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#eclampsia">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6168"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ecological_competition">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_917"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#economic_outlook_and_situation">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28674"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#economic_theory">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28675"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#educational_materials">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7639"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#educational_policy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2489"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#electric_power">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28005"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#electron_paramagnetic_resonance_spectroscopy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28241"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#electron_transfer">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27587"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#endosperm">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2562"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#energy_resources">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2570"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#enriched_foods">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34309"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#entomopathogenic_bacteria">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34819"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#environmental_assessment">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33483"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#environmental_protection">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15898"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#enzymatic_hydrolysis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26867"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#epidermis_(plant)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2617"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#eroded_soils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2650"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#erythroblasts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2659"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#estrus_synchronization">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7569"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#etiology">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15588"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#evaporation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2738"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#even-aged_stands">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28081"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fallow">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2784"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34007"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#family_resource_management">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28690"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#farm_budgets">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1134"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#farm_credit">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2795"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#farms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2809"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fats_and_oils_industry">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5335"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#feed_conversion">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16125"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#feed_supplements">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33996"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#female_fertility">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2851"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fen_soils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2854"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#filtration">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26789"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fire_fighters">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2914"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fire_fighting">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2908"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#firmness">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25422"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fish_fillets">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29019"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fish_nets">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2951"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fish_production">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2940"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fishing_line">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2949"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4349"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#flame_retardant_finishes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_11377"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#flavor">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10893"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#flow_resistance">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2989"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fluidized_beds">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28599"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#food_choices">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29779"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#food_coloring">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3015"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#food_fortification">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3018"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#food_intake">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3022"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#food_processing_equipment">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25773"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#food_rationing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16489"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#foreign_direct_investment">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3043"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#forest_steppe_soils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3053"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gait">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4413"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gas_engines">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26070"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gastric_acid">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2274"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gel_permeation_chromatography">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28294"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#genetic_merit">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1079"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#genome">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3224"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gentamicin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_11123"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#geophysics">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6950"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#germ">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3249"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gin_(beverage)">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7309"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#goat_cheese">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16083"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#grain_sorghum">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7249"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#grass_seed">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2832"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#green_leafy_vegetables">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3376"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ground_chicken_meat">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24000"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ham">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3481"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hamburgers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3480"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hard_cheeses">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16492"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hardness">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25422"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#harvest_date">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29464"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#harvesters">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25765"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#harvesting_equipment">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25744"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#health_policy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32496"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#heat">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24399"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#heat_stability">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_11486"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#height">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3536"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hematocrit">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34843"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hematophagy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37315"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hemocytes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_960"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hemoglobin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3462"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hemolymph">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16558"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hemostasis">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29138"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#herbal_tea">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35743"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#heterosis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3705"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#home_gardens">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2357"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#honey">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3652"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#horses">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7434"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hospital_food_service">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3513"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#housing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3678"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#humans">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8001"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#humid_zones">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3688"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hybrids">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16092"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3159"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hydroelectric_power">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8322"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hypercholesterolemia">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34364"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ice_nucleation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27549"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#immunity">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25740"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#immunoglobulin_A">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3805"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#immunoglobulin_M">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3805"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#immunomodulators">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27557"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#immunosuppressive_agents">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3810"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#indigestion">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2273"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#induced_molting">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32452"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#infant_formulas">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3850"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#inoculation_methods">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3879"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#inorganic_salts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6764"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#international_agreements">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3915"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#intervertebral_disks">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7306"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#intestinal_absorption">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2272"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#investment">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28706"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#investment_policy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28707"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#irrigation_systems">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3955"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#isolation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3965"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#isozymes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15987"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#journalists">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4054"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#karyotyping">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32486"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#labeling">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6199"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#labeling_techniques">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7835"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#labor_force">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4590"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lambing">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5604"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#land_levelers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25791"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#land_management">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9000036"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#land_ownership">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28718"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#land_resources">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5979"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#land_tenure">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7669"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#landforms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5834"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lard">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_23992"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#laxatives">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3199"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#licorice">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12201"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lids">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2994"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#light_requirement">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25196"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#liquid_fertilizers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25714"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25712"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#liquid_manure">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4373"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#low_fat_foods">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2816"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lupulon">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28449"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lymph_nodes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4483"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#macroeconomics">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28724"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#male_fertility">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4537"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#male_genitalia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4536"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mammary_neoplasms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4562"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#manual_weed_control">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8346"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mass_spectrometry">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7283"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#meat_meal">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4677"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#meat_paste">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4678"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#meat_processing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28609"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#meat_products">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4671"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#medicinal_plants">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2393"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#meronts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4750"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#metabolic_inhibitors">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_508"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#metestrus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6309"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#microorganisms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4807"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#milk">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4826"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#milk_ejection">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4140"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#milk_replacer">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16192"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#milking_machines">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4836"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mined_soils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1189"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mining">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6949"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#molting">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4957"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mountains">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3614"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#muskmelons">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12487"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#myocardium">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34055"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#naphthenates">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5069"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nasal_cavity">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5237"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#national_budget">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28735"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#national_income_accounting">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5076"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#natural_mating">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5084"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#near-infrared_spectroscopy">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28568"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#new_methods">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4788"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nomadic_people">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16142"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nontimber_forest_products">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5211"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nozzles">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5249"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nuclear_magnetic_resonance_spectroscopy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24405"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nutmeg">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_23169"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nutrient_requirements">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5277"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#oatmeal">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25489"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#oceans">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4607"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#off_flavors">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28336"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#organ_culture">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24574"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#organic_acids_and_salts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5382"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#organization_of_work">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8440"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ornamental_fish">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5413"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#orthopedics">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24123"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#osmolarity">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35835"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#osmosis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26870"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ova_transfer">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27585"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ovarioles">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5456"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#overeating">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5457"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#paddy_soils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5498"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#parasympatholytics">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5149"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#parathyroid_glands">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5580"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#paternal_effect">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2815"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pathogen_survival">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7538"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pathotypes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24059"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#patients">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5627"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#peanut_hulls">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35679"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#peanut_products">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5267"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pears">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5644"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pedicel">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5653"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pens">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29786"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#peripheral_nerves">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5137"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#peritoneum">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5712"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#permafrost">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5715"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phosphorescence">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7884"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phosphorus-potassium_fertilizers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5805"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phosphorus_fertilizers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5800"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#photoperiod">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5809"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#photoperiodism">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5809"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#photorespiration">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5810"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phycotoxins">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34323"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#physics">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5833"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#physiological_regulation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32719"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phytotoxins">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34323"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#planing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5992"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plant_care_equipment">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25760"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plant_fats_and_oils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8170"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plant_parasitic_nematodes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5972"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plant_pests">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16196"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plant_protein_concentrates">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8172"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plant_reproduction">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5976"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plantains_(fruit)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5989"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#plasma_membrane">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9693"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#polar_compounds">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36773"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#politics">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6064"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pollution">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6924"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#polymyxin_B">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29694"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#potassium_fertilizers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6138"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#potted_foliage_plants">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5414"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#poultry">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6145"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pour-on_formulations">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7533"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#precipitin_tests">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3809"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#precooling">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1854"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#predation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6162"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#processed_cheeses">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16501"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#product_development">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16018"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#product_grading">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1701"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#production_costs">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6202"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#prostate_cancer">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24407"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#public_opinion">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33530"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pulmonary_gas_exchange">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_11098"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#quarantine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6402"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rail_transportation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6434"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#raw_fruit">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3131"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#raw_vegetables">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8174"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#reclaimed_soils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6473"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#recombinant_vaccines">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27865"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#reflectometry">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25796"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#relative_humidity">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6496"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#reproductive_behavior">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37902"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#reproductive_disorders">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6508"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#reservoirs">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8324"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#resin_canals">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28100"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#risk_factors">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32668"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rivers">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29730"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rock_gardens">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6629"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#root_rot">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16033"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rumen_epithelium">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4967"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#rumen_fluids">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34895"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#runoff">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6697"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#salinity">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6751"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#saphenous_vein">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6631"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#saprophytes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6798"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sapwood">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6791"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#satellites">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_14093"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sausages">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_14025"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sea_transportation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6901"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sediment_deposition">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6926"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#seed_abortion">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_22"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#seed_cones">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15957"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#seed_dressings">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26820"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#selection_response">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34099"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#self-pollination">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6958"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#semichemical_pulping">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28130"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sensation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27922"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#separation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6973"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#service_industry">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6989"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#shea">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25505"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#shellfish">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7035"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#small_farms">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28726"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7113"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#small_fruits">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7151"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#smoked_meats">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7116"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#snakes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7122"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#social_behavior">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7129"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sociodemographic_characteristics">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36509"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sodium_carbonate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26825"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sodium_chloride">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7146"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#soil">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7156"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#soil_amendments">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7159"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#soil_cracks">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32597"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sowing">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29229"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sparkling_wines">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_9735"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#spoilage">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_10350"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#springs_(water)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8326"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#squid">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7343"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#stamens">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_406"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#stem_nodes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5204"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#storage_quality">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35287"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#stumps">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24412"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#subsurface_flow">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35388"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#subtropics">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_14658"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sugar_beet">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7499"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#superphosphates">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7521"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#surgery">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28180"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#surgical_equipment">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7532"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#surveys">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7537"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sympatholytics">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5149"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#synthetic_fibers">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2879"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7574"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tallow">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7595"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#temperate_zones">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7656"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#textile_fibers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7695"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#thermal_properties">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7720"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tillage_implements">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25768"/>
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7771"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tillers">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7773"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tilth">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7196"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#toasting">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6623"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#top_dressings">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7813"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#topping">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25716"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trachea_(vertebrates)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7836"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trade_agreements">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7849"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trade_negotiations">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7849"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trade_policy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7854"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#traffic">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37947"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trampling_damage">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24093"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#transgenes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34283"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#transplant_production">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35313"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#transport_proteins">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33946"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tropical_and_subtropical_fruits">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7974"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trucks">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_25687"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vector-borne_diseases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34142"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vegetable_pulp">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8173"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vegetables">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7388"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vermiculite">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8194"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vigor">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37512"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#virulence">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5629"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vitamin_deficiencies">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8272"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#vitellogenin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32703"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#voluntary_intake">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28786"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#water_mites">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3708"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#water_transportation">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31910"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#water_troughs">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7982"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#water_uptake">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28410"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#waxy_corn">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8337"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wholesale_marketing">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8385"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wilderness">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8388"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wind_speed">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8394"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#windbreaks">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8397"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wine_yeasts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28444"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wood_drying">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28196"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wood_poles">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6061"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#wood_shavings">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8430"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#yeast_extract">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36892"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#yogurt">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15463"/>
+    </rdf:Description>
+</rdf:RDF>

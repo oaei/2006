@@ -1,0 +1,608 @@
+
+<!-- Processed by Id: cwm.py,v 1.164 2004/10/28 17:41:59 timbl Exp -->
+<!--     using base file:/Users/wrvhage/Desktop/Research/OAEI 2006/SampleResults/SampleGoldStandard/biochemical_sample.ttl-->
+
+
+<rdf:RDF xmlns="http://www.w3.org/2004/02/skos/mapping#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#2,4,5-trichlorophenol">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31370"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#American_foul_brood">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36480"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Barley_yellow_striate_mosaic_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34752"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Borna_disease">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_736"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Coronavirus">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35634"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#DDT_(pesticide)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33467"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Granulovirus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34292"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Great_Island_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8293"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Haplorthods">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27538"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Hodgkin_disease">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35136"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Lyme_disease">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4482"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Lyssavirus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35370"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#MCPA_(herbicide)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4666"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Maize_streak_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33375"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Murine_leukemia_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4297"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#N-nitrosamine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5192"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Poxviridae">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3928"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Tomato_yellow_leaf_curl_virus">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32611"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#adenosine_diphosphate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_123"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#adipokinetic_hormone">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33448"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#aluminum">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_317"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#americium">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24814"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#amine_oxidase_(flavin-containing)">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29490"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#aminopeptidases">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29491"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#anaphylaxis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_387"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#anthocyanins">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8840"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#antimony">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_510"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#arginine_decarboxylase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8922"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ascorbate_oxidase">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5474"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bacterial_infections">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_770"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#benzoic_acid">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_881"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#benzoic_acids">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_881"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#benzoylprop">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31270"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#benzyladenine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_754"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#beta-galactosidase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24102"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#betaine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_563"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#biotin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_930"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#bluetongue">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_976"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#buthifazole">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31281"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#butylated_hydroxyanisole">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28257"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#carrageenan">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1339"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cellulases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1419"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#central_nervous_system_diseases">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5139"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chloroneb">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31305"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chlorotoluron">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37171"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chlorphoxim">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31466"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chlortetracycline">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7687"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chlortoluron">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37171"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cholecalciferol">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8271"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cholecystokinin">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16136"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cholelithiasis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16472"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#choline">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1585"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#chromium">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1595"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#colony-stimulating_factors">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35078"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#corneal_diseases">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2770"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cortisol">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3286"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#coumarin">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1933"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#cyclodextrins">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2234"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#deoxyribonucleases">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29499"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#dextran">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2233"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#dihydroxyphenylalanine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2367"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#disease_course">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24881"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#diuretic_hormone">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2342"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#dodecanoic_acid">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4226"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#drug_hypersensitivity">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29599"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#erythrose">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28360"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#estradiol">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5321"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#estrogens">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5321"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#flavones">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2964"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#footrot">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16424"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#fructokinase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33999"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#galactokinase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3167"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ghrelin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15979"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#glucocorticoids">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27849"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#glucose_6-phosphate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29505"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#glyceraldehyde-3-phosphate_dehydrogenase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29509"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#glycosaminoglycans">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_26784"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#gonadotropin-releasing_hormone">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15979"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#guanosine_triphosphate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3415"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hemangioma">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_412"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#histidine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3630"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hydrogen_sulfide">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15986"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hydrogenated_oils">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28400"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hydroxides">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3736"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#hypothalamic_hormones">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16028"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#insect_viruses">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3928"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#insulin-like_growth_factor_I">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34028"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#intervertebral_disks">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35161"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#iridoids">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36400"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lactose">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4146"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lanolin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28439"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lignin">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4329"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#liver_abscess">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_8564"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#luteinizing_hormone">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4304"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#lymphatic_diseases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4482"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#male_genital_diseases">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3223"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#maltose">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4550"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#manganese">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4571"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#methoxyflurane">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_35739"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#mineral_oil">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4851"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#neonates">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36767"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nucleotidases">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_12860"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#nucleotide_coenzymes">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1719"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#octopine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5308"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#organothiophosphorus_compounds">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5401"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#osteochondrosis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16449"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ovine_pulmonary_adenomatosis">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16460"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pemphigus_(skin_disease)">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7098"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#peste_des_petits_ruminants">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16789"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phenothiazine">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5775"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phenylalanine_ammonia-lyase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29522"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phytases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33525"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#phytohemagglutinin">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24042"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#piperazine">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_5923"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#platinum">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_4223"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pneumothorax">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_13471"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#poly(vinyl_chloride)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_28290"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#polyploidy">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_3843"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#progestational_hormones">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6217"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#protein_kinases">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29531"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#proteinases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6242"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pulmonary_artery">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_11682"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pyrazon">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31308"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#pyrethrins">
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7575"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#quinapyramine">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_512"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#recombinant_fusion_proteins">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27528"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#ribulose-bisphosphate_carboxylase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33542"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#satellites">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36574"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#saturated_fatty_acids">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29238"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#serine">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6982"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#skin_diseases">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7098"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sugar_substitutes">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7507"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sugars">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7498"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sulfadimethazine">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7512"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sulfonamides">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7512"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sulfonates">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34342"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sulfonylureas">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_37224"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sulfur_amino_acids">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_36893"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#sulfuric_acid">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7517"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tetrachlorodibenzo-p-dioxin">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33477"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#thiocarbamates">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_1296"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#thioglucosidase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_34058"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#transposition_(genetics)">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27529"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#triazamate">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_31518"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#trusts">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_6710"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tryptophan_2,3-dioxygenase">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7990"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#tularemia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_16464"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#typhoid_fever">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_29244"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#u-plasminogen_activator">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_27621"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#uronic_acids">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_7513"/>
+    </rdf:Description>
+</rdf:RDF>

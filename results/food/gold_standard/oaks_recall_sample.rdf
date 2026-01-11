@@ -1,0 +1,169 @@
+
+<!-- Processed by Id: cwm.py,v 1.164 2004/10/28 17:41:59 timbl Exp -->
+<!--     using base file:/Users/wrvhage/Desktop/Research/OAEI 2006/SampleRecall/oaks_recall.ttl-->
+
+
+<rdf:RDF xmlns="http://www.w3.org/2004/02/skos/mapping#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Fagaceae">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_2773"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus">
+        <exactMatch rdf:resource="http://www.foa.org/aos/agrovoc#c_6409"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_acutissima">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24684"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_agrifolia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33835"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_alba">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24685"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_cerris">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24686"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_coccifera">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32233"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_coccinea">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33836"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_dentata">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33837"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_douglasii">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33838"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_dumosa">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33839"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_ellipsoidalis">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24691"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_faginea">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33840"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_falcata">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24687"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_gambelii">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24688"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_garryana">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33841"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_glauca">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33842"/>
+        <narrowMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33849"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_havardii">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33843"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_ilex">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24689"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_ilex_subsp._rotundifolia">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_32234"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_infectoria">
+        <broadMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24689"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_kelloggii">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33845"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_laevis">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33846"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_leucotrichophora">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33844"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_macrocarpa">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33847"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_mongolica">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33848"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_montana">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24693"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_nigra">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24690"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_petraea">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24692"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_phellos">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33850"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_pubescens">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24694"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_pyrenaica">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24695"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_robur">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_15794"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_rubra">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24696"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_serrata">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33852"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_shumardii">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33853"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_stellata">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_33854"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_suber">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24697"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_velutina">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24698"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://agclass.nal.usda.gov/nalt/2006.xml#Quercus_virginiana">
+        <exactMatch rdf:resource="http://www.fao.org/aos/agrovoc#c_24699"/>
+    </rdf:Description>
+</rdf:RDF>
